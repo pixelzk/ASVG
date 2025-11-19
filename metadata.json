@@ -1,0 +1,5 @@
+{
+  "name": "AniGen SVG",
+  "description": "A generative AI playground that creates animated SVGs using the Gemini API, starting with a cow riding a horse.",
+  "requestFramePermissions": []
+}
